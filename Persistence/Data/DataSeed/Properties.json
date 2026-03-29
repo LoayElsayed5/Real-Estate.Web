@@ -1,0 +1,562 @@
+[
+  {
+    "Title": "Modern Apartment in Cairo",
+    "Description": "A cozy 2-bedroom apartment near downtown.",
+    "propertyType": 1,
+    "Images": {
+      "PropertyId": 1,
+      "MainImage": "apartment1_main.jpg",
+      "AdditionalImage": ["apartment1_1.jpg", "apartment1_2.jpg"]
+    },
+    "location": {
+      "City": "Cairo",
+      "Area": "Nasr City"
+    },
+    "Rooms": 2,
+    "Area": 120.5,
+    "finishType": 3,
+    "operationType": 1,
+    "publishStatus": 2,
+    "PublisherEmail": "owner1@example.com",
+    "paymentOptipon": 3,
+    "installmentPlans": [
+      {
+        "PropertyId": 1,
+        "DownPayment": 200000,
+        "InstallmentYears": 5,
+        "MonthlyPayment": 15000,
+        "FinalPayment": 50000
+      }
+    ],
+    "PriceInCashSale": 1200000,
+    "PriceInRent": null
+  },
+  {
+    "Title": "Luxury Villa in Alexandria",
+    "Description": "Spacious villa with sea view.",
+    "propertyType": 2,
+    "Images": {
+      "PropertyId": 2,
+      "MainImage": "villa_main.jpg",
+      "AdditionalImage": ["villa1.jpg", "villa2.jpg"]
+    },
+    "location": {
+      "City": "Alexandria",
+      "Area": "Miami"
+    },
+    "Rooms": 5,
+    "Area": 450.0,
+    "finishType": 6,
+    "operationType": 1,
+    "publishStatus": 1,
+    "PublisherEmail": "owner2@example.com",
+    "paymentOptipon": 1,
+    "installmentPlans": [],
+    "PriceInCashSale": 7500000,
+    "PriceInRent": null
+  },
+  {
+    "Title": "Office for Rent in Smart Village",
+    "Description": "Fully furnished office space in a prime location.",
+    "propertyType": 30,
+    "Images": {
+      "PropertyId": 3,
+      "MainImage": "office_main.jpg",
+      "AdditionalImage": []
+    },
+    "location": {
+      "City": "Giza",
+      "Area": "Smart Village"
+    },
+    "Rooms": null,
+    "Area": 300.0,
+    "finishType": 7,
+    "operationType": 2,
+    "publishStatus": 2,
+    "PublisherEmail": "agent@example.com",
+    "paymentOptipon": 2,
+    "installmentPlans": [
+      {
+        "PropertyId": 3,
+        "DownPayment": 100000,
+        "InstallmentYears": 3,
+        "MonthlyPayment": 8000,
+        "FinalPayment": null
+      }
+    ],
+    "PriceInCashSale": null,
+    "PriceInRent": 40000
+  },
+  {
+    "Title": "Land for Sale in New Capital",
+    "Description": "Prime land suitable for commercial building.",
+    "propertyType": 50,
+    "Images": {
+      "PropertyId": 4,
+      "MainImage": "land_main.jpg",
+      "AdditionalImage": []
+    },
+    "location": {
+      "City": "Cairo",
+      "Area": "New Capital"
+    },
+    "Rooms": null,
+    "Area": 2000.0,
+    "finishType": 1,
+    "operationType": 1,
+    "publishStatus": 3,
+    "PublisherEmail": "developer@example.com",
+    "paymentOptipon": 3,
+    "installmentPlans": [],
+    "PriceInCashSale": 15000000,
+    "PriceInRent": null
+  },
+  {
+    "Title": "Chalet in North Coast",
+    "Description": "Beachfront chalet with private garden.",
+    "propertyType": 8,
+    "Images": {
+      "PropertyId": 5,
+      "MainImage": "chalet_main.jpg",
+      "AdditionalImage": ["chalet1.jpg", "chalet2.jpg"]
+    },
+    "location": {
+      "City": "Matrouh",
+      "Area": "Sidi Abdelrahman"
+    },
+    "Rooms": 3,
+    "Area": 180.0,
+    "finishType": 4,
+    "operationType": 1,
+    "publishStatus": 2,
+    "PublisherEmail": "resort@example.com",
+    "paymentOptipon": 3,
+    "installmentPlans": [
+      {
+        "PropertyId": 5,
+        "DownPayment": 300000,
+        "InstallmentYears": 6,
+        "MonthlyPayment": 12000,
+        "FinalPayment": null
+      }
+    ],
+    "PriceInCashSale": 2000000,
+    "PriceInRent": null
+  },
+  {
+    "Title": "Studio in Maadi",
+    "Description": "Small studio perfect for students.",
+    "propertyType": 9,
+    "Images": {
+      "PropertyId": 6,
+      "MainImage": "studio_main.jpg",
+      "AdditionalImage": []
+    },
+    "location": {
+      "City": "Cairo",
+      "Area": "Maadi"
+    },
+    "Rooms": 1,
+    "Area": 60.0,
+    "finishType": 2,
+    "operationType": 2,
+    "publishStatus": 1,
+    "PublisherEmail": "landlord@example.com",
+    "paymentOptipon": 1,
+    "installmentPlans": [],
+    "PriceInCashSale": null,
+    "PriceInRent": 6000
+  },
+  {
+    "Title": "Townhouse in New Cairo",
+    "Description": "Modern townhouse with backyard.",
+    "propertyType": 5,
+    "Images": {
+      "PropertyId": 7,
+      "MainImage": "townhouse_main.jpg",
+      "AdditionalImage": []
+    },
+    "location": {
+      "City": "Cairo",
+      "Area": "Fifth Settlement"
+    },
+    "Rooms": 4,
+    "Area": 250.0,
+    "finishType": 5,
+    "operationType": 1,
+    "publishStatus": 2,
+    "PublisherEmail": "realtor@example.com",
+    "paymentOptipon": 2,
+    "installmentPlans": [
+      {
+        "PropertyId": 7,
+        "DownPayment": 400000,
+        "InstallmentYears": 8,
+        "MonthlyPayment": 20000,
+        "FinalPayment": 100000
+      }
+    ],
+    "PriceInCashSale": 3500000,
+    "PriceInRent": null
+  },
+  {
+    "Title": "Clinic for Rent in Dokki",
+    "Description": "Fully equipped clinic ready for doctors.",
+    "propertyType": 31,
+    "Images": {
+      "PropertyId": 8,
+      "MainImage": "clinic_main.jpg",
+      "AdditionalImage": []
+    },
+    "location": {
+      "City": "Giza",
+      "Area": "Dokki"
+    },
+    "Rooms": 3,
+    "Area": 150.0,
+    "finishType": 3,
+    "operationType": 2,
+    "publishStatus": 2,
+    "PublisherEmail": "healthcenter@example.com",
+    "paymentOptipon": 1,
+    "installmentPlans": [],
+    "PriceInCashSale": null,
+    "PriceInRent": 20000
+  },
+  {
+    "Title": "Warehouse in Obour",
+    "Description": "Large warehouse for storage and logistics.",
+    "propertyType": 52,
+    "Images": {
+      "PropertyId": 9,
+      "MainImage": "warehouse_main.jpg",
+      "AdditionalImage": []
+    },
+    "location": {
+      "City": "Cairo",
+      "Area": "Obour"
+    },
+    "Rooms": null,
+    "Area": 1000.0,
+    "finishType": 2,
+    "operationType": 2,
+    "publishStatus": 1,
+    "PublisherEmail": "storage@example.com",
+    "paymentOptipon": 1,
+    "installmentPlans": [],
+    "PriceInCashSale": null,
+    "PriceInRent": 50000
+  },
+  {
+    "Title": "Penthouse in Zamalek",
+    "Description": "High-end penthouse with Nile view.",
+    "propertyType": 7,
+    "Images": {
+      "PropertyId": 10,
+      "MainImage": "penthouse_main.jpg",
+      "AdditionalImage": []
+    },
+    "location": {
+      "City": "Cairo",
+      "Area": "Zamalek"
+    },
+    "Rooms": 4,
+    "Area": 350.0,
+    "finishType": 6,
+    "operationType": 1,
+    "publishStatus": 2,
+    "PublisherEmail": "luxury@example.com",
+    "paymentOptipon": 3,
+    "installmentPlans": [
+      {
+        "PropertyId": 10,
+        "DownPayment": 800000,
+        "InstallmentYears": 7,
+        "MonthlyPayment": 35000,
+        "FinalPayment": 200000
+      }
+    ],
+    "PriceInCashSale": 7000000,
+    "PriceInRent": null
+  },
+  {
+    "Title": "Garage for Rent in Mohandessin",
+    "Description": "Safe and secure underground garage.",
+    "propertyType": 53,
+    "Images": {
+      "PropertyId": 11,
+      "MainImage": "garage_main.jpg",
+      "AdditionalImage": []
+    },
+    "location": {
+      "City": "Giza",
+      "Area": "Mohandessin"
+    },
+    "Rooms": null,
+    "Area": 80.0,
+    "finishType": 1,
+    "operationType": 2,
+    "publishStatus": 1,
+    "PublisherEmail": "parking@example.com",
+    "paymentOptipon": 1,
+    "installmentPlans": [],
+    "PriceInCashSale": null,
+    "PriceInRent": 2000
+  },
+  {
+    "Title": "Branded Apartment in Downtown",
+    "Description": "Serviced branded apartment with full facilities.",
+    "propertyType": 12,
+    "Images": {
+      "PropertyId": 12,
+      "MainImage": "branded_apartment.jpg",
+      "AdditionalImage": []
+    },
+    "location": {
+      "City": "Cairo",
+      "Area": "Downtown"
+    },
+    "Rooms": 3,
+    "Area": 200.0,
+    "finishType": 7,
+    "operationType": 1,
+    "publishStatus": 2,
+    "PublisherEmail": "brand@example.com",
+    "paymentOptipon": 3,
+    "installmentPlans": [
+      {
+        "PropertyId": 12,
+        "DownPayment": 500000,
+        "InstallmentYears": 5,
+        "MonthlyPayment": 25000,
+        "FinalPayment": null
+      }
+    ],
+    "PriceInCashSale": 4500000,
+    "PriceInRent": null
+  },
+  {
+    "Title": "Duplex in Heliopolis",
+    "Description": "Spacious duplex with garden.",
+    "propertyType": 6,
+    "Images": {
+      "PropertyId": 13,
+      "MainImage": "duplex.jpg",
+      "AdditionalImage": []
+    },
+    "location": {
+      "City": "Cairo",
+      "Area": "Heliopolis"
+    },
+    "Rooms": 4,
+    "Area": 280.0,
+    "finishType": 4,
+    "operationType": 1,
+    "publishStatus": 2,
+    "PublisherEmail": "owner13@example.com",
+    "paymentOptipon": 1,
+    "installmentPlans": [],
+    "PriceInCashSale": 3200000,
+    "PriceInRent": null
+  },
+  {
+    "Title": "Serviced Studio in 6th of October",
+    "Description": "Compact serviced studio apartment.",
+    "propertyType": 10,
+    "Images": {
+      "PropertyId": 14,
+      "MainImage": "serviced_studio.jpg",
+      "AdditionalImage": []
+    },
+    "location": {
+      "City": "Giza",
+      "Area": "6th of October"
+    },
+    "Rooms": 1,
+    "Area": 55.0,
+    "finishType": 3,
+    "operationType": 2,
+    "publishStatus": 3,
+    "PublisherEmail": "owner14@example.com",
+    "paymentOptipon": 2,
+    "installmentPlans": [
+      {
+        "PropertyId": 14,
+        "DownPayment": 50000,
+        "InstallmentYears": 2,
+        "MonthlyPayment": 3000,
+        "FinalPayment": null
+      }
+    ],
+    "PriceInCashSale": null,
+    "PriceInRent": 3500
+  },
+  {
+    "Title": "Retail Shop in Mall of Egypt",
+    "Description": "Prime retail space inside mall.",
+    "propertyType": 32,
+    "Images": {
+      "PropertyId": 15,
+      "MainImage": "retail.jpg",
+      "AdditionalImage": []
+    },
+    "location": {
+      "City": "Giza",
+      "Area": "Mall of Egypt"
+    },
+    "Rooms": null,
+    "Area": 90.0,
+    "finishType": 5,
+    "operationType": 2,
+    "publishStatus": 2,
+    "PublisherEmail": "mall@example.com",
+    "paymentOptipon": 1,
+    "installmentPlans": [],
+    "PriceInCashSale": null,
+    "PriceInRent": 15000
+  },
+  {
+    "Title": "Luxury Cabin in Ain Sokhna",
+    "Description": "Beach cabin with sea view.",
+    "propertyType": 18,
+    "Images": {
+      "PropertyId": 16,
+      "MainImage": "cabin.jpg",
+      "AdditionalImage": []
+    },
+    "location": {
+      "City": "Suez",
+      "Area": "Ain Sokhna"
+    },
+    "Rooms": 2,
+    "Area": 90.0,
+    "finishType": 5,
+    "operationType": 1,
+    "publishStatus": 1,
+    "PublisherEmail": "resort16@example.com",
+    "paymentOptipon": 3,
+    "installmentPlans": [
+      {
+        "PropertyId": 16,
+        "DownPayment": 120000,
+        "InstallmentYears": 4,
+        "MonthlyPayment": 7000,
+        "FinalPayment": null
+      }
+    ],
+    "PriceInCashSale": 900000,
+    "PriceInRent": null
+  },
+  {
+    "Title": "Building for Sale in Downtown",
+    "Description": "Whole building suitable for offices.",
+    "propertyType": 51,
+    "Images": {
+      "PropertyId": 17,
+      "MainImage": "building.jpg",
+      "AdditionalImage": []
+    },
+    "location": {
+      "City": "Cairo",
+      "Area": "Downtown"
+    },
+    "Rooms": null,
+    "Area": 1200.0,
+    "finishType": 2,
+    "operationType": 1,
+    "publishStatus": 2,
+    "PublisherEmail": "investor@example.com",
+    "paymentOptipon": 1,
+    "installmentPlans": [],
+    "PriceInCashSale": 25000000,
+    "PriceInRent": null
+  },
+  {
+    "Title": "Serviced Apartment in Sheikh Zayed",
+    "Description": "Premium serviced apartment with gym access.",
+    "propertyType": 11,
+    "Images": {
+      "PropertyId": 18,
+      "MainImage": "serviced_apartment.jpg",
+      "AdditionalImage": []
+    },
+    "location": {
+      "City": "Giza",
+      "Area": "Sheikh Zayed"
+    },
+    "Rooms": 2,
+    "Area": 110.0,
+    "finishType": 6,
+    "operationType": 1,
+    "publishStatus": 2,
+    "PublisherEmail": "owner18@example.com",
+    "paymentOptipon": 2,
+    "installmentPlans": [
+      {
+        "PropertyId": 18,
+        "DownPayment": 150000,
+        "InstallmentYears": 3,
+        "MonthlyPayment": 9000,
+        "FinalPayment": 30000
+      }
+    ],
+    "PriceInCashSale": 1200000,
+    "PriceInRent": null
+  },
+  {
+    "Title": "Ultra Luxury Villa in New Cairo",
+    "Description": "Ultra-luxury villa with swimming pool.",
+    "propertyType": 16,
+    "Images": {
+      "PropertyId": 19,
+      "MainImage": "ultra_villa.jpg",
+      "AdditionalImage": []
+    },
+    "location": {
+      "City": "Cairo",
+      "Area": "New Cairo"
+    },
+    "Rooms": 6,
+    "Area": 600.0,
+    "finishType": 7,
+    "operationType": 1,
+    "publishStatus": 2,
+    "PublisherEmail": "ultra@example.com",
+    "paymentOptipon": 3,
+    "installmentPlans": [
+      {
+        "PropertyId": 19,
+        "DownPayment": 2000000,
+        "InstallmentYears": 10,
+        "MonthlyPayment": 70000,
+        "FinalPayment": 1000000
+      }
+    ],
+    "PriceInCashSale": 20000000,
+    "PriceInRent": null
+  },
+  {
+    "Title": "Industrial Land in 10th of Ramadan",
+    "Description": "Industrial land suitable for factories.",
+    "propertyType": 50,
+    "Images": {
+      "PropertyId": 20,
+      "MainImage": "industrial_land.jpg",
+      "AdditionalImage": []
+    },
+    "location": {
+      "City": "Sharqia",
+      "Area": "10th of Ramadan"
+    },
+    "Rooms": null,
+    "Area": 5000.0,
+    "finishType": 1,
+    "operationType": 1,
+    "publishStatus": 1,
+    "PublisherEmail": "landowner@example.com",
+    "paymentOptipon": 1,
+    "installmentPlans": [],
+    "PriceInCashSale": 50000000,
+    "PriceInRent": null
+  }
+]
